@@ -176,6 +176,10 @@ section {
   background: #E5E5EA;
 }
 
+.mobile-only-btn {
+  display: none;
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -720,6 +724,16 @@ a.contact-method:hover .method-icon {
 
   .nav-links a {
     font-size: 1.5rem;
+  }
+
+  .desktop-only-btn {
+    display: none;
+  }
+
+  .mobile-only-btn {
+    display: inline-block;
+    font-size: 1.2rem;
+    padding: 12px 24px;
   }
 
   .burger-menu.active span:nth-child(1) {
